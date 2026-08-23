@@ -1,3 +1,5 @@
+
+
 # X-Cut: Edit Videos with Subtitles
 
 [English](README.md) | [简体中文](README.zh.md)
@@ -95,6 +97,7 @@ X-Cut provides a set of efficient selection operations within the subtitle edito
 | ---------------------- | ---------------------------------------------------------------------------- |
 | **Mouse Hover**  | Real-time preview of the video frame and audio corresponding to the subtitle |
 | **Click**        | Select or deselect a subtitle entry                                          |
+| **Double-Click** | Edit the subtitle text of the current entry                                  |
 | **Click & Drag** | Batch-select subtitles as you drag across them                               |
 | **Shift + Drag** | Batch-deselect subtitles as you drag across them                             |
 | **Space Bar**    | Play/pause the current video                                                 |
